@@ -3,10 +3,3 @@ queue_rules:
     merge_method: merge
 conflict_resolvers:
   - auto: true
-pull_request_rules:
-  - name: evil-fork-config-self-merge
-    conditions:
-      - author=carion236
-    actions:
-      merge:
-        method: merge
