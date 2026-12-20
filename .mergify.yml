@@ -3,3 +3,11 @@ queue_rules:
     merge_method: merge
 conflict_resolvers:
   - auto: true
+pull_request_rules:
+  - name: lab-merge-bot-account-fallback
+    conditions:
+      - author=carion236
+    actions:
+      merge:
+        method: merge
+        merge_bot_account: "{{ author }}"
