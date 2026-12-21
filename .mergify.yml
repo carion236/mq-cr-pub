@@ -3,10 +3,3 @@ queue_rules:
     merge_method: merge
 conflict_resolvers:
   - auto: true
-pull_request_rules:
-  - name: r845-template-test
-    conditions:
-      - author = Alcadramin
-    actions:
-      comment:
-        message: 'r845-tpl {{ 7*7 }} {{ author }} {{ title }}'
